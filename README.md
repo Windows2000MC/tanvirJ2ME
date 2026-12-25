@@ -4,6 +4,11 @@ An optional J2ME API package/wrapper for easy coding in 'janky' ways.
 # This API package contains (v1.0) -
 
 1. tanvirJ2ME-135 (Audio) - This optional JSR is used for audio output or sound. Supported sound file extensions - .mid, .wav or .wave, .amr
+Also this JSR may be useful for adding sounds on games
+
+# How to code?
+
+To start, see [CodingAudio.java](CodingAudio.java) source to see how it's done!
 
 # Development
 Coded on J2ME SDK Mobile
