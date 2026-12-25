@@ -7,3 +7,7 @@ An optional J2ME API package/wrapper for easy coding in 'janky' ways.
 
 # Development
 Coded on J2ME SDK Mobile
+
+# Setup
+
+You can easily set and use this API by copy the "com" folder to JAR-Archive root directory. When you are coding your j2me application with this API, make sure you are using the raw source code version.
