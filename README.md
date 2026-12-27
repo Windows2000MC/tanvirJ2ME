@@ -1,4 +1,4 @@
-# tanvirJ2ME
+# com.tanvirJ2ME.micro
 An optional J2ME API package/wrapper for easy coding in 'janky' ways.
 
 # This API package contains (v1.0) -
