@@ -24,4 +24,8 @@ You can easily set and use this API by copy the "com" folder to JAR-Archive root
 
 # Minimum Requirements
 
-Reqires JSR-135 MMAPI (Mobile Media API) with audio/midi, audio/wav, audio/amr to use (can be separated)
+tanvirJ2ME-135 (Audio) -
+Reqires JSR-135 MMAPI (Mobile Media API) with audio/midi, audio/wav, audio/amr to use (can be separated).
+
+com.tanvirJ2ME.micro.until.Lang -
+Requires CLDC to work.
