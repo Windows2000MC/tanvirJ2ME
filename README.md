@@ -6,7 +6,7 @@ An optional J2ME API package/wrapper for easy coding in 'janky' ways.
 1. tanvirJ2ME-135 (Audio) - This optional JSR is used for audio output or sound. Supported sound file extensions - .mid, .wav or .wave, .amr
 Also this JSR may be useful for adding sounds on games
 
-2. com.tanvirJ2ME.micro.until.Lang - This class file for loading string from text file to code. Useful for adding Multiple Languages in a single J2ME application without messing the source code
+2. com.tanvirJ2ME.micro.until.Lang - This class file for loading strings from text file to code. Useful for adding Multiple Languages in a single J2ME application without messing the source code
 
 # How to code?
 
