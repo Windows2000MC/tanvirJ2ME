@@ -8,7 +8,10 @@ Also this JSR may be useful for adding sounds on games
 
 # How to code?
 
-To start, see [CodingAudio.java](CodingAudio.java) source to see how it's done!
+To start, see the list of source files to see how it's done!
+
+1. [CodingAudio.java](CodingAudio.java)
+2. [CodingLang.java](CodingLang.java)
 
 # Development
 Coded on J2ME SDK Mobile
