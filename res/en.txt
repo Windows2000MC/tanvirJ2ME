@@ -1,0 +1,4 @@
+f=Welcome
+fText=Hello World from text file
+#You can put comments like this!
+cmdExit=Exit
