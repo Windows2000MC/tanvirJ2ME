@@ -11,7 +11,7 @@ Also this JSR may be useful for adding sounds on games
 To start, see the list of source files to see how it's done!
 
 1. [CodingAudio.java](CodingAudio.java)
-2. [CodingLang.java](CodingLang.java)
+2. [CodingLang.java](CodingLang.java) and [en.txt](/res/en.txt)
 
 # Development
 Coded on J2ME SDK Mobile
